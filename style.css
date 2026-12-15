@@ -60,8 +60,8 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .bone-highlight { fill: none; stroke: #fff5e9; stroke-width: 4; stroke-linecap: round; opacity: .74; }
 .implant-fixture { transform-box: fill-box; transform-origin: center; animation: fixture-install 8s cubic-bezier(.4, 0, .2, 1) infinite; }
 .fixture-core { fill: url(#implantMetal); stroke: #58776d; stroke-width: 2; stroke-linejoin: round; }
-.fixture-thread { fill: none; stroke: #536f65; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
-.fixture-thread-glint { fill: none; stroke: #f3f7f1; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; opacity: .82; }
+.fixture-thread { fill: none; stroke: #71877d; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.fixture-thread-glint { fill: none; stroke: #f8faf6; stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; opacity: .82; }
 .fixture-slot { fill: none; stroke: #fffefa; stroke-width: 3; stroke-linecap: round; opacity: .6; }
 .fixture-top { fill: #eaf3ea; stroke: #58776d; stroke-width: 2; }
 .implant-abutment { fill: url(#implantMetal); stroke: #58776d; stroke-width: 2; stroke-linejoin: round; opacity: 0; transform-box: fill-box; transform-origin: center; animation: abutment-connect 8s ease-in-out infinite; }
