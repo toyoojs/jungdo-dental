@@ -51,40 +51,47 @@
       </div>
 
       <div class="hero-art" aria-label="임플란트 픽스처 식립부터 보철물 연결까지의 과정을 보여주는 애니메이션">
-        <div class="art-sun"></div>
-        <div class="art-orbit orbit-one"></div>
-        <div class="art-orbit orbit-two"></div>
-        <div class="art-card card-top"><span class="mini-icon">01</span><span>픽스처 식립</span></div>
-        <div class="art-card card-bottom"><span class="mini-check">03</span><span>크라운 체결</span></div>
         <div class="implant-stage" role="img" aria-label="나사형 픽스처를 잇몸뼈에 식립한 후 지대주와 인공치아를 순서대로 연결합니다">
           <svg class="implant-animation" viewBox="0 0 320 350" aria-hidden="true">
             <defs>
-              <linearGradient id="implantBone" x1="0" y1="0" x2="0.8" y2="1">
-                <stop offset="0" stop-color="#f4dfc8"/>
-                <stop offset="1" stop-color="#d8b996"/>
+              <linearGradient id="implantBone" x1="0" y1="0" x2="0.9" y2="1">
+                <stop offset="0" stop-color="#f7ead7"/>
+                <stop offset=".48" stop-color="#ead1b4"/>
+                <stop offset="1" stop-color="#c7a27d"/>
               </linearGradient>
               <linearGradient id="implantMetal" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#7b9b91"/>
-                <stop offset=".45" stop-color="#f7fbf5"/>
-                <stop offset="1" stop-color="#77978d"/>
+                <stop offset="0" stop-color="#637f77"/>
+                <stop offset=".18" stop-color="#c4d1ca"/>
+                <stop offset=".42" stop-color="#f7faf5"/>
+                <stop offset=".58" stop-color="#aec0b9"/>
+                <stop offset=".82" stop-color="#e5ebe5"/>
+                <stop offset="1" stop-color="#66847b"/>
               </linearGradient>
               <linearGradient id="implantCrown" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#fffefa"/>
-                <stop offset="1" stop-color="#dcebe3"/>
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset=".48" stop-color="#f6f8f2"/>
+                <stop offset="1" stop-color="#cbd9d0"/>
               </linearGradient>
-              <pattern id="boneGrain" width="30" height="26" patternUnits="userSpaceOnUse">
-                <circle cx="7" cy="8" r="2" fill="#c69f79" opacity=".32"/>
-                <circle cx="22" cy="19" r="3" fill="#fff5e9" opacity=".65"/>
+              <linearGradient id="gumTissue" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#dfa99b"/>
+                <stop offset=".48" stop-color="#cb897b"/>
+                <stop offset="1" stop-color="#b76f65"/>
+              </linearGradient>
+              <pattern id="boneGrain" width="58" height="48" patternUnits="userSpaceOnUse">
+                <path d="M2 9 Q11 2 19 10 T36 10 M19 10 Q13 20 20 27 T31 43 M36 10 Q45 4 55 12 M3 34 Q12 28 20 34 M35 28 Q44 20 55 29" fill="none" stroke="#a98261" stroke-width="2" stroke-linecap="round" opacity=".24"/>
+                <path d="M6 18 Q13 13 18 19 M40 39 Q47 32 54 38" fill="none" stroke="#fff6eb" stroke-width="2.5" stroke-linecap="round" opacity=".48"/>
               </pattern>
             </defs>
             <ellipse class="implant-ground-shadow" cx="160" cy="309" rx="112" ry="17"/>
-            <path class="jaw-bone" d="M25 165 Q60 151 98 160 Q128 168 160 159 Q192 168 222 160 Q260 151 295 165 L295 337 Q160 352 25 337Z" fill="url(#implantBone)"/>
-            <path d="M25 165 Q60 151 98 160 Q128 168 160 159 Q192 168 222 160 Q260 151 295 165 L295 337 Q160 352 25 337Z" fill="url(#boneGrain)" opacity=".65"/>
+            <path class="jaw-bone" d="M25 165 Q60 151 98 160 Q128 168 160 159 Q192 168 222 160 Q260 151 295 165 L295 337 Q160 352 25 337Z" fill="url(#implantBone)" stroke="#bd9875" stroke-width="1.5"/>
+            <path d="M26 166 Q60 153 98 162 Q128 170 160 161 Q192 170 222 162 Q260 153 294 166 L294 337 Q160 351 26 337Z" fill="url(#boneGrain)" opacity=".76"/>
             <path class="gum-layer" d="M25 157 Q62 145 100 153 Q127 159 141 151 Q160 141 179 151 Q193 159 220 153 Q260 145 295 157 L295 179 Q257 168 221 174 Q192 179 178 170 Q160 159 142 170 Q128 179 99 174 Q62 168 25 179Z"/>
-            <path class="bone-highlight" d="M42 191 Q78 181 109 190 M211 190 Q244 182 278 191"/>
+            <path class="gum-highlight" d="M36 156 Q72 147 103 155 M217 155 Q250 147 283 156"/>
+            <path class="bone-highlight" d="M42 193 Q78 183 109 192 M211 192 Q244 184 278 193"/>
             <g class="implant-fixture">
               <path class="fixture-core" d="M143 147 L177 147 L177 246 L160 268 L143 246Z"/>
               <path class="fixture-thread" d="M141 166 L179 176 L141 187 L179 198 L141 209 L179 220 L143 232 L177 242"/>
+              <path class="fixture-thread-glint" d="M143 164 L177 173 L143 184 L177 195 L143 206 L177 217 L145 229 L174 239"/>
               <path class="fixture-slot" d="M151 151 L151 239"/>
               <ellipse cx="160" cy="148" rx="19" ry="6" class="fixture-top"/>
             </g>
@@ -94,8 +101,9 @@
               <ellipse cx="160" cy="124" rx="14" ry="5" class="abutment-top"/>
             </g>
             <g class="implant-crown">
-              <path d="M128 78 C128 58 142 49 153 53 Q158 55 160 61 Q162 55 167 53 C178 49 192 58 192 78 L190 105 Q189 118 178 123 L172 127 L172 139 L148 139 L148 127 L142 123 Q131 118 130 105Z" fill="url(#implantCrown)" stroke="#276653" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M128 78 C128 58 142 49 153 53 Q158 55 160 61 Q162 55 167 53 C178 49 192 58 192 78 L190 105 Q189 118 178 123 L172 127 L172 139 L148 139 L148 127 L142 123 Q131 118 130 105Z" fill="url(#implantCrown)" stroke="#718f84" stroke-width="2.5" stroke-linejoin="round"/>
               <path d="M140 76 Q148 66 157 66" class="crown-glint"/>
+              <path d="M150 134 L170 134" class="crown-joint"/>
             </g>
             <path class="implant-axis" d="M160 21 L160 49"/>
             <path class="implant-arrow" d="M153 42 L160 50 L167 42"/>
@@ -106,8 +114,7 @@
           <span class="step-abutment"><b>02</b> 어버트먼트</span><i></i>
           <span class="step-crown"><b>03</b> 크라운</span>
         </div>
-        <div class="art-caption"><span>IMPLANT</span><span>식립 · 회복 기간은 생략한 개념 애니메이션</span></div>
-        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
+        <div class="art-caption"><span>개념 애니메이션 · 실제 회복 기간은 생략</span></div>
       </div>
       <div class="hero-bottomline"><span>진료의 시작은 충분한 설명입니다.</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span></div>
     </section>
@@ -206,4 +213,3 @@
   </footer>
 </body>
 </html>
-

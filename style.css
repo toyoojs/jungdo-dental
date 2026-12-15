@@ -50,45 +50,36 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .text-link { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font-size: 12px; font-weight: 600; transition: color .2s; }
 .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 50px; color: #778279; font-size: 11px; }
 .note-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid var(--sage-dark); border-radius: 50%; color: var(--green); font-size: 12px; }
-.hero-art { position: relative; display: grid; min-height: 480px; place-items: center; overflow: hidden; border-radius: 48% 48% 8px 8px; background: #e8eee6; }
-.art-sun { position: absolute; top: 64px; right: 78px; width: 125px; height: 125px; border-radius: 50%; background: #f5dfc6; }
-.art-orbit { position: absolute; width: 330px; height: 330px; border: 1px solid rgba(39, 102, 83, .16); border-radius: 50%; animation: orbit-turn 14s linear infinite; }
-.art-orbit::after { position: absolute; top: 50%; right: -4px; width: 8px; height: 8px; border: 2px solid #e8eee6; border-radius: 50%; background: var(--green); content: ""; }
-.orbit-two { width: 405px; height: 405px; border-color: rgba(39, 102, 83, .09); animation-direction: reverse; animation-duration: 21s; }
-.orbit-two::after { width: 6px; height: 6px; right: -3px; background: var(--orange); }
-.implant-stage { position: relative; z-index: 1; display: grid; width: min(320px, 88%); height: 350px; place-items: center; }
-.implant-animation { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 14px 14px rgba(28, 74, 57, .1)); }
+.hero-art { position: relative; display: grid; min-height: 480px; place-items: center; overflow: hidden; border: 1px solid rgba(39, 102, 83, .1); border-radius: 20px; background: radial-gradient(ellipse at 52% 39%, #f4f7f0 0%, #e8eee6 58%, #e1e9e1 100%); box-shadow: 0 24px 60px rgba(39, 73, 57, .07); }
+.hero-art::before { position: absolute; top: 50%; left: 50%; width: 350px; height: 350px; border-radius: 50%; background: radial-gradient(circle, rgba(171, 199, 180, .34), rgba(171, 199, 180, 0) 70%); content: ""; transform: translate(-50%, -52%); }
+.implant-stage { position: relative; z-index: 1; display: grid; width: min(360px, 90%); height: 380px; place-items: center; }
+.implant-animation { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 18px 18px rgba(28, 74, 57, .14)); }
 .implant-ground-shadow { fill: rgba(28, 74, 57, .12); filter: blur(7px); animation: implant-shadow 8s ease-in-out infinite; }
-.gum-layer { fill: #d89482; stroke: #c67e6e; stroke-width: 2; stroke-linejoin: round; }
-.bone-highlight { fill: none; stroke: #fff5e9; stroke-width: 5; stroke-linecap: round; opacity: .7; }
+.gum-layer { fill: url(#gumTissue); stroke: #b9786c; stroke-width: 1.5; stroke-linejoin: round; }
+.gum-highlight { fill: none; stroke: #f6d3c5; stroke-width: 2.5; stroke-linecap: round; opacity: .72; }
+.bone-highlight { fill: none; stroke: #fff5e9; stroke-width: 4; stroke-linecap: round; opacity: .74; }
 .implant-fixture { transform-box: fill-box; transform-origin: center; animation: fixture-install 8s cubic-bezier(.4, 0, .2, 1) infinite; }
-.fixture-core { fill: url(#implantMetal); stroke: #42695d; stroke-width: 3; stroke-linejoin: round; }
-.fixture-thread { fill: none; stroke: #42695d; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.fixture-core { fill: url(#implantMetal); stroke: #58776d; stroke-width: 2; stroke-linejoin: round; }
+.fixture-thread { fill: none; stroke: #536f65; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.fixture-thread-glint { fill: none; stroke: #f3f7f1; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; opacity: .82; }
 .fixture-slot { fill: none; stroke: #fffefa; stroke-width: 3; stroke-linecap: round; opacity: .6; }
-.fixture-top { fill: #eaf3ea; stroke: #42695d; stroke-width: 3; }
-.implant-abutment { fill: url(#implantMetal); stroke: #42695d; stroke-width: 3; stroke-linejoin: round; opacity: 0; transform-box: fill-box; transform-origin: center; animation: abutment-connect 8s ease-in-out infinite; }
+.fixture-top { fill: #eaf3ea; stroke: #58776d; stroke-width: 2; }
+.implant-abutment { fill: url(#implantMetal); stroke: #58776d; stroke-width: 2; stroke-linejoin: round; opacity: 0; transform-box: fill-box; transform-origin: center; animation: abutment-connect 8s ease-in-out infinite; }
 .metal-glint { fill: none; stroke: #fffefa; stroke-width: 2; opacity: .8; }
 .abutment-top { fill: #f5faf3; }
+.crown-joint { fill: none; stroke: #8a9e93; stroke-width: 1.5; stroke-linecap: round; }
 .implant-crown { opacity: 0; transform-box: fill-box; transform-origin: center; animation: crown-seat 8s cubic-bezier(.2, .75, .25, 1) infinite; }
-.crown-glint { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; opacity: .9; }
+.crown-glint { fill: none; stroke: #fff; stroke-width: 4.5; stroke-linecap: round; opacity: .92; }
 .implant-axis { fill: none; stroke: #276653; stroke-width: 2; stroke-dasharray: 4 5; opacity: .6; animation: axis-guide 8s ease-in-out infinite; }
 .implant-arrow { fill: none; stroke: #276653; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: .6; animation: axis-guide 8s ease-in-out infinite; }
-.art-card { position: absolute; z-index: 3; display: flex; align-items: center; gap: 9px; padding: 11px 14px; border: 1px solid rgba(39, 102, 83, .08); border-radius: 6px; background: rgba(255, 254, 250, .94); box-shadow: 0 12px 32px rgba(34, 69, 54, .09); color: #41544a; font-size: 11px; font-weight: 600; }
-.card-top { top: 125px; left: 12%; }
-.card-bottom { right: 8%; bottom: 116px; }
-.mini-icon { color: #c68b54; font-size: 9px; font-weight: 700; }
-.mini-check { display: grid; width: 21px; height: 21px; place-items: center; border-radius: 50%; color: white; background: var(--green); font-size: 8px; }
-.implant-steps { position: absolute; z-index: 3; right: 7%; bottom: 52px; left: 7%; display: flex; align-items: center; justify-content: space-between; gap: 7px; color: #708078; font-size: 9px; }
-.implant-steps span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; opacity: .48; }
-.implant-steps b { display: grid; width: 19px; height: 19px; place-items: center; border: 1px solid #aabeb0; border-radius: 50%; color: var(--green); font-size: 8px; }
-.implant-steps i { width: 14px; height: 1px; flex: 1; background: #b9cbbd; }
+.implant-steps { position: absolute; z-index: 3; right: 8%; bottom: 51px; left: 8%; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #63756a; font-size: 9px; }
+.implant-steps span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; opacity: .48; }
+.implant-steps b { display: grid; width: 21px; height: 21px; place-items: center; border: 1px solid #a5b9aa; border-radius: 50%; background: rgba(255, 255, 250, .55); color: var(--green); font-size: 8px; }
+.implant-steps i { width: 18px; height: 1px; flex: 1; background: #adbfaf; }
 .step-fixture { animation: phase-fixture 8s linear infinite; }
 .step-abutment { animation: phase-abutment 8s linear infinite; }
 .step-crown { animation: phase-crown 8s linear infinite; }
-.art-caption { position: absolute; bottom: 20px; left: 28px; display: flex; gap: 9px; color: #728278; font-size: 7px; font-weight: 600; letter-spacing: .08em; }
-.spark { position: absolute; color: #c99058; }
-.spark-a { top: 76px; left: 23%; font-size: 21px; }
-.spark-b { right: 20%; bottom: 54px; font-size: 17px; }
+.art-caption { position: absolute; bottom: 20px; left: 0; right: 0; display: flex; justify-content: center; color: #728278; font-size: 8px; font-weight: 500; letter-spacing: .02em; }
 @keyframes fixture-install {
   0%, 3% { transform: translateY(-92px); opacity: 1; }
   38%, 94% { transform: translateY(0); opacity: 1; }
@@ -127,7 +118,6 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
   61%, 96% { opacity: 1; color: var(--green); }
   97%, 100% { opacity: .48; color: #708078; }
 }
-@keyframes orbit-turn { to { transform: rotate(360deg); } }
 .hero-bottomline { position: absolute; right: 0; bottom: 24px; left: 0; display: flex; justify-content: space-between; color: #849088; font-size: 10px; }
 .scroll-cue { font-size: 8px; font-weight: 600; letter-spacing: .15em; }
 .scroll-cue b { margin-left: 8px; color: var(--green); font-size: 14px; }
@@ -238,10 +228,7 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
   .primary-nav a { font-size: 11px; }
   .header-cta { gap: 9px; padding-inline: 12px; font-size: 10px; }
   .hero-art { min-height: 420px; }
-  .implant-stage { width: min(285px, 90%); height: 320px; }
-  .art-card { font-size: 9px; }
-  .card-top { left: 5%; }
-  .card-bottom { right: 3%; }
+  .implant-stage { width: min(330px, 92%); height: 345px; }
   .faq-inner { grid-template-columns: .7fr 1fr 1.4fr; gap: 23px; }
   .visit-section { gap: 48px; }
 }
@@ -267,17 +254,14 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
   .hero h1 { font-size: clamp(48px, 13vw, 68px); }
   .hero-description { margin: 18px 0 23px; font-size: 14px; }
   .hero-note { margin-top: 25px; font-size: 9px; }
-  .hero-art { min-height: 375px; border-radius: 47% 47% 5px 5px; }
-  .art-sun { top: 35px; right: 18%; width: 100px; height: 100px; }
-  .art-orbit { width: 280px; height: 280px; }
-  .orbit-two { width: 340px; height: 340px; }
-  .implant-stage { width: min(250px, 88%); height: 275px; }
-  .implant-steps { bottom: 49px; gap: 4px; font-size: 7px; }
+  .hero-art { min-height: 370px; border-radius: 15px; }
+  .hero-art::before { width: 300px; height: 300px; }
+  .implant-stage { width: min(290px, 90%); height: 300px; }
+  .implant-steps { right: 6%; bottom: 48px; left: 6%; gap: 5px; font-size: 7px; }
   .implant-steps span { gap: 3px; }
-  .implant-steps b { width: 16px; height: 16px; font-size: 7px; }
-  .art-caption { bottom: 17px; left: 16px; font-size: 6px; }
-  .card-top { top: 90px; left: 4%; }
-  .card-bottom { right: 3%; bottom: 82px; }
+  .implant-steps b { width: 17px; height: 17px; font-size: 7px; }
+  .implant-steps i { width: 9px; }
+  .art-caption { bottom: 15px; font-size: 7px; }
   .hero-bottomline { bottom: 22px; font-size: 9px; }
   .scroll-cue { display: none; }
   .intro { grid-template-columns: 1fr; gap: 35px; padding: 76px 0 82px; }
@@ -322,10 +306,9 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
-  .art-orbit, .implant-ground-shadow, .implant-fixture, .implant-abutment, .implant-crown, .implant-axis, .implant-arrow, .implant-steps span { animation: none !important; }
+  .implant-ground-shadow, .implant-fixture, .implant-abutment, .implant-crown, .implant-axis, .implant-arrow, .implant-steps span { animation: none !important; }
   .implant-fixture { transform: none; opacity: 1; }
   .implant-abutment, .implant-crown { transform: none; opacity: 1; }
   .implant-axis, .implant-arrow { opacity: 0; }
   .implant-steps span { opacity: 1; }
 }
-
