@@ -52,11 +52,11 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .note-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid var(--sage-dark); border-radius: 50%; color: var(--green); font-size: 12px; }
 .hero-art { position: relative; display: grid; min-height: 480px; place-items: center; overflow: hidden; border-radius: 48% 48% 8px 8px; background: #e8eee6; }
 .art-sun { position: absolute; top: 64px; right: 78px; width: 125px; height: 125px; border-radius: 50%; background: #f5dfc6; }
-.art-orbit { position: absolute; width: 330px; height: 330px; border: 1px solid rgba(39, 102, 83, .16); border-radius: 50%; }
-.orbit-two { width: 405px; height: 405px; border-color: rgba(39, 102, 83, .09); }
+.art-orbit { position: absolute; width: 330px; height: 330px; border: 1px solid rgba(39, 102, 83, .16); border-radius: 50%; animation: orbit-turn 42s linear infinite; }
+.orbit-two { width: 405px; height: 405px; border-color: rgba(39, 102, 83, .09); animation-direction: reverse; animation-duration: 58s; }
 .tooth-stage { position: relative; display: grid; width: 300px; height: 330px; place-items: center; border-radius: 49% 49% 45% 45%; background: linear-gradient(150deg, #b9d1c1, #d5e3d6 55%, #c2d8c9); box-shadow: 0 22px 55px rgba(39, 102, 83, .12); transform: rotate(-5deg); }
-.hero-tooth { position: relative; z-index: 2; width: 190px; filter: drop-shadow(0 15px 12px rgba(28, 74, 57, .12)); transform: rotate(5deg); }
-.tooth-shadow { position: absolute; bottom: 26px; width: 155px; height: 18px; border-radius: 50%; background: rgba(28, 74, 57, .14); filter: blur(9px); }
+.hero-tooth { position: relative; z-index: 2; width: 190px; filter: drop-shadow(0 15px 12px rgba(28, 74, 57, .12)); transform: rotate(5deg); transform-origin: 50% 52%; animation: tooth-float 5.5s ease-in-out infinite; }
+.tooth-shadow { position: absolute; bottom: 26px; width: 155px; height: 18px; border-radius: 50%; background: rgba(28, 74, 57, .14); filter: blur(9px); animation: shadow-breathe 5.5s ease-in-out infinite; }
 .art-card { position: absolute; z-index: 3; display: flex; align-items: center; gap: 9px; padding: 11px 14px; border: 1px solid rgba(39, 102, 83, .08); border-radius: 6px; background: rgba(255, 254, 250, .94); box-shadow: 0 12px 32px rgba(34, 69, 54, .09); color: #41544a; font-size: 11px; font-weight: 600; }
 .card-top { top: 125px; left: 12%; }
 .card-bottom { right: 8%; bottom: 116px; }
@@ -66,6 +66,15 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .spark { position: absolute; color: #c99058; }
 .spark-a { top: 76px; left: 23%; font-size: 21px; }
 .spark-b { right: 20%; bottom: 54px; font-size: 17px; }
+@keyframes tooth-float {
+  0%, 100% { transform: rotate(5deg) translate3d(0, 0, 0); }
+  50% { transform: rotate(-1deg) translate3d(0, -9px, 0); }
+}
+@keyframes shadow-breathe {
+  0%, 100% { transform: scaleX(1); opacity: .8; }
+  50% { transform: scaleX(.78); opacity: .48; }
+}
+@keyframes orbit-turn { to { transform: rotate(360deg); } }
 .hero-bottomline { position: absolute; right: 0; bottom: 24px; left: 0; display: flex; justify-content: space-between; color: #849088; font-size: 10px; }
 .scroll-cue { font-size: 8px; font-weight: 600; letter-spacing: .15em; }
 .scroll-cue b { margin-left: 8px; color: var(--green); font-size: 14px; }
@@ -258,5 +267,6 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  .hero-tooth, .tooth-shadow, .art-orbit { animation: none !important; }
 }
 
