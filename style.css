@@ -90,10 +90,10 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .spark-a { top: 76px; left: 23%; font-size: 21px; }
 .spark-b { right: 20%; bottom: 54px; font-size: 17px; }
 @keyframes fixture-install {
-  0%, 3% { transform: translateY(-92px) rotate(0deg); opacity: 1; }
-  38%, 94% { transform: translateY(0) rotate(720deg); opacity: 1; }
+  0%, 3% { transform: translateY(-92px); opacity: 1; }
+  38%, 94% { transform: translateY(0); opacity: 1; }
   98% { opacity: 0; }
-  100% { transform: translateY(-92px) rotate(0deg); opacity: 0; }
+  100% { transform: translateY(-92px); opacity: 0; }
 }
 @keyframes abutment-connect {
   0%, 42% { transform: translateY(-35px); opacity: 0; }
