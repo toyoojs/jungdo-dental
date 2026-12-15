@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f2">
+  <meta name="description" content="군포 정도치과 연습용 홈페이지입니다. 진료 항목과 병원 소개를 확인해 보세요.">
+  <title>정도치과 | 군포</title>
+  <link rel="icon" type="image/svg+xml" href="assets/jungdo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="demo-notice">연습용 가상 홈페이지입니다 <span>실제 진료·예약을 제공하지 않습니다.</span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="정도치과 홈">
+      <img src="assets/jungdo-mark.svg" alt="" width="44" height="44">
+      <span class="brand-copy"><strong>정도치과</strong><small>GUNPO DENTAL CARE</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
+      <span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="주요 메뉴">
+      <a href="#about">정도치과</a>
+      <a href="#care">진료 안내</a>
+      <a href="#team">의료진</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+
+    <a class="header-cta" href="#contact">상담 연결 준비 중 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> GUNPO · DENTAL CARE</p>
+        <h1 id="hero-title">오늘의 치아를<br><em>오래 건강하게.</em></h1>
+        <p class="hero-description">충분히 듣고, 꼼꼼히 살피고,<br class="desktop-only"> 꼭 필요한 진료를 차근차근 안내합니다.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#care">진료 항목 살펴보기 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about">정도치과 소개 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>치료를 결정하기 전, 궁금한 점부터 편하게 확인하세요.</span></div>
+      </div>
+
+      <div class="hero-art" aria-label="치아 건강을 상징하는 그래픽" role="img">
+        <div class="art-sun"></div>
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-card card-top"><span class="mini-icon">✦</span><span>세심한 진단</span></div>
+        <div class="art-card card-bottom"><span class="mini-check">✓</span><span>꼭 필요한 진료</span></div>
+        <div class="tooth-stage">
+          <div class="tooth-shadow"></div>
+          <svg class="hero-tooth" viewBox="0 0 240 270" aria-hidden="true">
+            <defs>
+              <linearGradient id="toothFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fffefa"/>
+                <stop offset="1" stop-color="#dcebe3"/>
+              </linearGradient>
+            </defs>
+            <path d="M120 40c-28-22-79-12-87 33-7 38 13 70 23 101 8 25 15 57 33 57 19 0 13-66 32-66s13 66 32 66c18 0 25-32 33-57 10-31 30-63 23-101-8-45-59-55-87-33Z" fill="url(#toothFill)" stroke="#276653" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M84 84c8-11 20-16 34-16" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+            <circle cx="168" cy="76" r="8" fill="#e5ad73"/>
+          </svg>
+        </div>
+        <div class="art-caption"><span>01</span><span>CARE WITH CLARITY</span></div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
+      </div>
+      <div class="hero-bottomline"><span>진료의 시작은 충분한 설명입니다.</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-label"><span>01</span> OUR APPROACH</div>
+      <div class="intro-content">
+        <p class="eyebrow">정도치과가 생각하는 진료</p>
+        <h2>정확한 진단과 설명으로<br><em>치료의 기준을 함께 세웁니다.</em></h2>
+        <p class="body-copy">치아 상태와 생활 습관은 사람마다 다릅니다. 정도치과는 현재 상태와 가능한 선택지를 알기 쉽게 설명하고, 환자와 함께 치료 계획을 세우는 진료를 지향합니다.</p>
+        <div class="principles">
+          <article><span class="principle-number">01</span><h3>충분히 듣기</h3><p>불편한 점과 걱정을 먼저 듣습니다.</p></article>
+          <article><span class="principle-number">02</span><h3>꼼꼼히 살피기</h3><p>검사와 진단 결과를 이해하기 쉽게 설명합니다.</p></article>
+          <article><span class="principle-number">03</span><h3>함께 결정하기</h3><p>치료 방법과 과정을 충분히 상의합니다.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="care-section" id="care">
+      <div class="section-wrap care-inner">
+        <div class="care-heading">
+          <div class="section-label"><span>02</span> DENTAL CARE</div>
+          <div><p class="eyebrow">진료 항목</p><h2>필요한 진료를<br><em>한눈에 살펴보세요.</em></h2></div>
+          <p class="care-aside">진료 적용 여부와 방법은<br>개별 검사 후 안내합니다.</p>
+        </div>
+
+        <div class="care-grid">
+          <a class="care-card" href="#contact"><span class="care-index">01 / RESTORE</span><span class="care-symbol symbol-implant" aria-hidden="true">◉</span><h3>임플란트</h3><p>치아를 잃은 부위의 회복을 위한 진단과 치료 계획</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">02 / ALIGN</span><span class="care-symbol symbol-align" aria-hidden="true">⌁</span><h3>치아교정</h3><p>치열과 교합 상태를 살펴보는 맞춤 교정 상담</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">03 / PRESERVE</span><span class="care-symbol symbol-preserve" aria-hidden="true">✳</span><h3>충치·보존치료</h3><p>자연치아를 지키기 위한 충치 및 신경 치료</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">04 / GUM CARE</span><span class="care-symbol symbol-gum" aria-hidden="true">〰</span><h3>잇몸·치주치료</h3><p>잇몸 건강을 위한 스케일링과 치주 관리</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">05 / ORAL SURGERY</span><span class="care-symbol symbol-surgery" aria-hidden="true">＋</span><h3>사랑니·구강외과</h3><p>사랑니와 구강 내 불편에 대한 검사와 상담</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">06 / GROW</span><span class="care-symbol symbol-kids" aria-hidden="true">⌣</span><h3>소아·청소년 치과</h3><p>성장 단계에 맞춘 어린이와 청소년 구강 관리</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">07 / COMFORT</span><span class="care-symbol symbol-jaw" aria-hidden="true">◌</span><h3>턱관절·구강내과</h3><p>턱관절 통증과 입안 불편을 살펴보는 진료</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="care-card" href="#contact"><span class="care-index">08 / SMILE</span><span class="care-symbol symbol-smile" aria-hidden="true">⌒</span><h3>심미치료·미백</h3><p>치아의 색과 모양을 고려한 심미 상담</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="care-disclaimer">※ 이 페이지의 진료 항목은 연습용 예시입니다. 실제 진료 가능 여부와 치료 계획은 의료기관에 확인해야 합니다.</p>
+      </div>
+    </section>
+
+    <section class="team-section section-wrap" id="team">
+      <div class="team-visual">
+        <div class="portrait-shape"><span class="portrait-spark">✳</span><div class="portrait-head"></div><div class="portrait-body"></div><div class="portrait-coat"></div></div>
+        <div class="team-visual-label"><span>CARE, TOGETHER</span><span>GUNPO · JUNGDO</span></div>
+      </div>
+      <div class="team-copy">
+        <div class="section-label"><span>03</span> OUR PEOPLE</div>
+        <p class="eyebrow">의료진 소개</p>
+        <h2>믿을 수 있는 설명,<br><em>차분한 진료를 약속합니다.</em></h2>
+        <p class="body-copy">환자 한 분 한 분의 이야기를 듣고, 검사 결과와 치료 과정을 이해하기 쉽게 안내하는 진료를 목표로 합니다.</p>
+        <div class="doctor-card"><span class="doctor-mark">JD</span><div><strong>정도치과 의료진</strong><small>의료진 정보는 준비 중입니다.</small></div><span class="doctor-arrow">↗</span></div>
+        <p class="demo-caption">연습용 페이지라 실제 의료진 이력이나 자격 정보는 기재하지 않았습니다.</p>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="section-wrap faq-inner">
+        <div class="section-label"><span>04</span> QUESTIONS</div>
+        <div class="faq-heading"><p class="eyebrow">자주 묻는 질문</p><h2>방문 전에<br><em>궁금한 점을 확인하세요.</em></h2></div>
+        <div class="faq-list">
+          <details><summary><span>첫 방문 때 무엇을 준비하면 되나요?</span><i aria-hidden="true">+</i></summary><p>현재 복용 중인 약이나 이전 검사 자료가 있다면 상담에 도움이 될 수 있습니다. 이 페이지는 연습용이라 실제 방문 정보는 해당 의료기관에 확인해야 합니다.</p></details>
+          <details><summary><span>치료 방법과 비용은 어떻게 알 수 있나요?</span><i aria-hidden="true">+</i></summary><p>정확한 치료 방법과 비용은 구강 상태와 검사 결과에 따라 달라질 수 있습니다. 상담 후 개별 안내가 필요합니다.</p></details>
+          <details><summary><span>상담이나 예약은 어디서 하나요?</span><i aria-hidden="true">+</i></summary><p>전화·온라인 예약 버튼은 실제 연결 정보를 받은 뒤 연결할 예정입니다. 현재는 화면 구성만 준비한 상태입니다.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section section-wrap" id="visit">
+      <div class="visit-copy">
+        <div class="section-label"><span>05</span> FIND US</div>
+        <p class="eyebrow">군포에서 만나요</p>
+        <h2>정도치과에<br><em>오시는 길</em></h2>
+        <p class="body-copy">주소와 진료시간, 주차 및 대중교통 정보를 여기에 안내할 수 있어요.</p>
+        <div class="visit-info"><span>ADDRESS</span><strong>경기도 군포시 <small>상세 주소 준비 중</small></strong></div>
+        <div class="visit-info"><span>HOURS</span><strong>진료시간 안내 준비 중</strong></div>
+        <a class="text-link" href="#contact">지도 연결 준비 중 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="map-placeholder" role="img" aria-label="군포 위치 지도 자리표시자">
+        <div class="map-grid"></div><div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div>
+        <div class="map-pin"><span class="pin-dot"></span><strong>정도치과</strong><small>GUNPO</small></div>
+        <span class="map-note">MAP · 군포시 위치 안내 준비 중</span>
+      </div>
+    </section>
+
+    <section class="contact-band section-wrap" id="contact">
+      <div><p class="eyebrow">CONTACT</p><h2>연결 정보는<br class="mobile-only"> 차근차근 채워갈게요.</h2></div>
+      <a class="button button-light" href="#contact" aria-disabled="true">상담 연결 준비 중 <span aria-hidden="true">↗</span></a>
+      <p class="contact-note">전화·예약·지도 버튼은 실제 정보를 받은 뒤 연결합니다.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><img src="assets/jungdo-mark.svg" alt="" width="40" height="40"><span class="brand-copy"><strong>정도치과</strong><small>GUNPO DENTAL CARE</small></span></a>
+    <p>연습용 가상 홈페이지 · 실제 의료기관이 아닙니다.</p>
+    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
+
