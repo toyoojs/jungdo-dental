@@ -52,8 +52,10 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .note-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid var(--sage-dark); border-radius: 50%; color: var(--green); font-size: 12px; }
 .hero-art { position: relative; display: grid; min-height: 480px; place-items: center; overflow: hidden; border-radius: 48% 48% 8px 8px; background: #e8eee6; }
 .art-sun { position: absolute; top: 64px; right: 78px; width: 125px; height: 125px; border-radius: 50%; background: #f5dfc6; }
-.art-orbit { position: absolute; width: 330px; height: 330px; border: 1px solid rgba(39, 102, 83, .16); border-radius: 50%; animation: orbit-turn 42s linear infinite; }
-.orbit-two { width: 405px; height: 405px; border-color: rgba(39, 102, 83, .09); animation-direction: reverse; animation-duration: 58s; }
+.art-orbit { position: absolute; width: 330px; height: 330px; border: 1px solid rgba(39, 102, 83, .16); border-radius: 50%; animation: orbit-turn 14s linear infinite; }
+.art-orbit::after { position: absolute; top: 50%; right: -4px; width: 8px; height: 8px; border: 2px solid #e8eee6; border-radius: 50%; background: var(--green); content: ""; }
+.orbit-two { width: 405px; height: 405px; border-color: rgba(39, 102, 83, .09); animation-direction: reverse; animation-duration: 21s; }
+.orbit-two::after { width: 6px; height: 6px; right: -3px; background: var(--orange); }
 .tooth-stage { position: relative; display: grid; width: 300px; height: 330px; place-items: center; border-radius: 49% 49% 45% 45%; background: linear-gradient(150deg, #b9d1c1, #d5e3d6 55%, #c2d8c9); box-shadow: 0 22px 55px rgba(39, 102, 83, .12); transform: rotate(-5deg); }
 .hero-tooth { position: relative; z-index: 2; width: 190px; filter: drop-shadow(0 15px 12px rgba(28, 74, 57, .12)); transform: rotate(5deg); transform-origin: 50% 52%; animation: tooth-float 5.5s ease-in-out infinite; }
 .tooth-shadow { position: absolute; bottom: 26px; width: 155px; height: 18px; border-radius: 50%; background: rgba(28, 74, 57, .14); filter: blur(9px); animation: shadow-breathe 5.5s ease-in-out infinite; }
@@ -67,8 +69,8 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .spark-a { top: 76px; left: 23%; font-size: 21px; }
 .spark-b { right: 20%; bottom: 54px; font-size: 17px; }
 @keyframes tooth-float {
-  0%, 100% { transform: rotate(5deg) translate3d(0, 0, 0); }
-  50% { transform: rotate(-1deg) translate3d(0, -9px, 0); }
+  0%, 100% { transform: perspective(700px) rotateY(-14deg) rotateZ(10deg) translate3d(0, 0, 0); }
+  50% { transform: perspective(700px) rotateY(14deg) rotateZ(-10deg) translate3d(0, -12px, 0); }
 }
 @keyframes shadow-breathe {
   0%, 100% { transform: scaleX(1); opacity: .8; }
