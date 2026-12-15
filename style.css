@@ -90,21 +90,23 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .spark-a { top: 76px; left: 23%; font-size: 21px; }
 .spark-b { right: 20%; bottom: 54px; font-size: 17px; }
 @keyframes fixture-install {
-  0%, 7% { transform: translateY(-92px) rotate(0deg); opacity: 0; }
-  10% { opacity: 1; }
-  38% { transform: translateY(0) rotate(720deg); opacity: 1; }
-  75% { transform: translateY(0) rotate(720deg); opacity: 1; }
-  84%, 100% { transform: translateY(-92px) rotate(0deg); opacity: 0; }
+  0% { transform: translateY(-92px) rotate(0deg); opacity: 0; }
+  3% { opacity: 1; }
+  38%, 92% { transform: translateY(0) rotate(720deg); opacity: 1; }
+  96% { opacity: 0; }
+  100% { transform: translateY(-92px) rotate(0deg); opacity: 0; }
 }
 @keyframes abutment-connect {
-  0%, 40% { transform: translateY(-35px); opacity: 0; }
-  49%, 76% { transform: translateY(0); opacity: 1; }
-  85%, 100% { transform: translateY(-35px); opacity: 0; }
+  0%, 42% { transform: translateY(-35px); opacity: 0; }
+  49%, 92% { transform: translateY(0); opacity: 1; }
+  96% { opacity: 0; }
+  100% { transform: translateY(-35px); opacity: 0; }
 }
 @keyframes crown-seat {
-  0%, 54% { transform: translateY(-52px); opacity: 0; }
-  62%, 76% { transform: translateY(0); opacity: 1; }
-  86%, 100% { transform: translateY(-52px); opacity: 0; }
+  0%, 53% { transform: translateY(-52px); opacity: 0; }
+  61%, 92% { transform: translateY(0); opacity: 1; }
+  96% { opacity: 0; }
+  100% { transform: translateY(-52px); opacity: 0; }
 }
 @keyframes axis-guide {
   0%, 8% { opacity: .65; }
@@ -120,13 +122,13 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 }
 @keyframes phase-abutment {
   0%, 39% { opacity: .48; color: #708078; }
-  40%, 61% { opacity: 1; color: var(--green); }
-  62%, 100% { opacity: .48; color: #708078; }
+  40%, 60% { opacity: 1; color: var(--green); }
+  61%, 100% { opacity: .48; color: #708078; }
 }
 @keyframes phase-crown {
-  0%, 61% { opacity: .48; color: #708078; }
-  62%, 78% { opacity: 1; color: var(--green); }
-  79%, 100% { opacity: .48; color: #708078; }
+  0%, 60% { opacity: .48; color: #708078; }
+  61%, 96% { opacity: 1; color: var(--green); }
+  97%, 100% { opacity: .48; color: #708078; }
 }
 @keyframes orbit-turn { to { transform: rotate(360deg); } }
 .hero-bottomline { position: absolute; right: 0; bottom: 24px; left: 0; display: flex; justify-content: space-between; color: #849088; font-size: 10px; }
