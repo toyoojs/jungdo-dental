@@ -50,27 +50,63 @@
         <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>치료를 결정하기 전, 궁금한 점부터 편하게 확인하세요.</span></div>
       </div>
 
-      <div class="hero-art" aria-label="치아 건강을 상징하는 그래픽" role="img">
+      <div class="hero-art" aria-label="임플란트 픽스처 식립부터 보철물 연결까지의 과정을 보여주는 애니메이션">
         <div class="art-sun"></div>
         <div class="art-orbit orbit-one"></div>
         <div class="art-orbit orbit-two"></div>
-        <div class="art-card card-top"><span class="mini-icon">✦</span><span>세심한 진단</span></div>
-        <div class="art-card card-bottom"><span class="mini-check">✓</span><span>꼭 필요한 진료</span></div>
-        <div class="tooth-stage">
-          <div class="tooth-shadow"></div>
-          <svg class="hero-tooth" viewBox="0 0 240 270" aria-hidden="true">
+        <div class="art-card card-top"><span class="mini-icon">01</span><span>픽스처 식립</span></div>
+        <div class="art-card card-bottom"><span class="mini-check">03</span><span>보철물 체결</span></div>
+        <div class="implant-stage" role="img" aria-label="나사형 픽스처를 잇몸뼈에 식립한 후 지대주와 인공치아를 순서대로 연결합니다">
+          <svg class="implant-animation" viewBox="0 0 320 350" aria-hidden="true">
             <defs>
-              <linearGradient id="toothFill" x1="0" y1="0" x2="1" y2="1">
+              <linearGradient id="implantBone" x1="0" y1="0" x2="0.8" y2="1">
+                <stop offset="0" stop-color="#f4dfc8"/>
+                <stop offset="1" stop-color="#d8b996"/>
+              </linearGradient>
+              <linearGradient id="implantMetal" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#7b9b91"/>
+                <stop offset=".45" stop-color="#f7fbf5"/>
+                <stop offset="1" stop-color="#77978d"/>
+              </linearGradient>
+              <linearGradient id="implantCrown" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0" stop-color="#fffefa"/>
                 <stop offset="1" stop-color="#dcebe3"/>
               </linearGradient>
+              <pattern id="boneGrain" width="30" height="26" patternUnits="userSpaceOnUse">
+                <circle cx="7" cy="8" r="2" fill="#c69f79" opacity=".32"/>
+                <circle cx="22" cy="19" r="3" fill="#fff5e9" opacity=".65"/>
+              </pattern>
             </defs>
-            <path d="M120 40c-28-22-79-12-87 33-7 38 13 70 23 101 8 25 15 57 33 57 19 0 13-66 32-66s13 66 32 66c18 0 25-32 33-57 10-31 30-63 23-101-8-45-59-55-87-33Z" fill="url(#toothFill)" stroke="#276653" stroke-width="5" stroke-linejoin="round"/>
-            <path d="M84 84c8-11 20-16 34-16" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>
-            <circle cx="168" cy="76" r="8" fill="#e5ad73"/>
+            <ellipse class="implant-ground-shadow" cx="160" cy="309" rx="112" ry="17"/>
+            <path class="jaw-bone" d="M25 165 Q60 151 98 160 Q128 168 160 159 Q192 168 222 160 Q260 151 295 165 L295 337 Q160 352 25 337Z" fill="url(#implantBone)"/>
+            <path d="M25 165 Q60 151 98 160 Q128 168 160 159 Q192 168 222 160 Q260 151 295 165 L295 337 Q160 352 25 337Z" fill="url(#boneGrain)" opacity=".65"/>
+            <path class="gum-layer" d="M25 157 Q62 145 100 153 Q127 159 141 151 Q160 141 179 151 Q193 159 220 153 Q260 145 295 157 L295 179 Q257 168 221 174 Q192 179 178 170 Q160 159 142 170 Q128 179 99 174 Q62 168 25 179Z"/>
+            <path class="bone-highlight" d="M42 191 Q78 181 109 190 M211 190 Q244 182 278 191"/>
+            <g class="implant-fixture">
+              <path class="fixture-core" d="M143 147 L177 147 L177 246 L160 268 L143 246Z"/>
+              <path class="fixture-thread" d="M141 166 L179 176 L141 187 L179 198 L141 209 L179 220 L143 232 L177 242"/>
+              <path class="fixture-slot" d="M151 151 L151 239"/>
+              <ellipse cx="160" cy="148" rx="19" ry="6" class="fixture-top"/>
+            </g>
+            <g class="implant-abutment">
+              <path d="M149 126 L171 126 L174 151 L160 160 L146 151Z"/>
+              <path d="M154 130 L154 151" class="metal-glint"/>
+              <ellipse cx="160" cy="126" rx="11" ry="4" class="abutment-top"/>
+            </g>
+            <g class="implant-crown">
+              <path d="M128 78 C128 58 142 49 153 53 Q158 55 160 61 Q162 55 167 53 C178 49 192 58 192 78 L190 107 Q189 119 177 123 L160 129 L143 123 Q131 119 130 107Z" fill="url(#implantCrown)" stroke="#276653" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M140 76 Q148 66 157 66" class="crown-glint"/>
+            </g>
+            <path class="implant-axis" d="M160 21 L160 49"/>
+            <path class="implant-arrow" d="M153 42 L160 50 L167 42"/>
           </svg>
         </div>
-        <div class="art-caption"><span>01</span><span>CARE WITH CLARITY</span></div>
+        <div class="implant-steps" aria-hidden="true">
+          <span class="step-fixture"><b>01</b> 픽스처</span><i></i>
+          <span class="step-abutment"><b>02</b> 지대주</span><i></i>
+          <span class="step-crown"><b>03</b> 보철물</span>
+        </div>
+        <div class="art-caption"><span>IMPLANT</span><span>식립 · 회복 기간은 생략한 개념 애니메이션</span></div>
         <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
       </div>
       <div class="hero-bottomline"><span>진료의 시작은 충분한 설명입니다.</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span></div>
